@@ -16,3 +16,6 @@ Software developer and AI researcher | VAF Ubwenge Tech | Kigali, Rwanda
 ![Stats](./profile/stats.svg)
 
 ![Streak](https://streak-stats.demolab.com?user=map-boy)
+
+## Research
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--2351--4470-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-2351-4470)

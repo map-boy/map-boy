@@ -1,4 +1,4 @@
-﻿# MUGISHA Alain Paisible
+﻿# Alain Paisible MUGISHA
 Software developer and AI researcher | VAF Ubwenge Tech | Kigali, Rwanda
 
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-umwe-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/umwe)

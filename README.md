@@ -13,9 +13,10 @@ Software developer and AI researcher | VAF Ubwenge Tech | Kigali, Rwanda
 ![Profile](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=map-boy&theme=default)
 
 ![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=map-boy&theme=default)
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=map-boy&theme=default)
+![Stats](./profile/stats.svg)
 
 ![Streak](https://streak-stats.demolab.com?user=map-boy)
 
 ## Contribution Activity
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=map-boy&theme=github-compact&hide_border=true)
+![Activity](https://ghchart.rshah.org/map-boy)
+
